@@ -38,7 +38,7 @@ print(f"Official MCP servers: {len(official)}")
 
 ## Related Commercial SaaS & App Research Datasets (WindSeed)
 
-- **500 Verified Paid Micro-SaaS & Extensions CSV + JSON:** [Preview 25 rows free on WindSeed](https://windseed.app/niche-database?utm_source=github&utm_medium=readme&utm_campaign=open_data&utm_content=mcp-servers-registry-transport-auth-2026-dataset) — **`$9` one-time** (`WELCOME25` auto-applied, `$12` reg.)
+- **500 Verified Paid Micro-SaaS & Extensions CSV + JSON:** [Preview 25 rows free on WindSeed](https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=mcp_servers_registry_transport_auth_2026_dataset) — **`$9` one-time** (`WELCOME25` auto-applied, `$12` reg.)
 - **300 Verified Paid Chrome Extensions & US iOS Apps CSV + JSON:** [Preview 25 rows free on WindSeed](https://windseed.app/app-niches-database?utm_source=github&utm_medium=readme&utm_campaign=open_data&utm_content=mcp-servers-registry-transport-auth-2026-dataset) — **`$9` one-time** (`WELCOME25` auto-applied, `$12` reg.)
 - **WindSeed All-Access Pro (128+ Local Tools + Both 2026 Datasets):** [View Plans](https://windseed.app/pricing?from=mcp-dock-dir) — `$19/mo` or `$99/yr` (`$74.25` first year with `WELCOME25`)
 
